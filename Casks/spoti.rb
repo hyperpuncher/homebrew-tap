@@ -1,6 +1,6 @@
 cask "spoti" do
-  version "0.10.0"
-  sha256 "6509af7d1573c357d1dca24629d28f0c64e93bd71709f49fe9be6c2a97f6352a"
+  version "0.11.0"
+  sha256 "faff4cd3b030ca302f228331bcb614c7038c90a626421db5bff3f5f72ec54940"
 
   url "https://github.com/hyperpuncher/spoti/releases/download/v#{version}/spoti-macos-arm64.tar.zst"
   name "spoti"
