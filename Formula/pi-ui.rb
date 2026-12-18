@@ -1,17 +1,17 @@
 class PiUi < Formula
   desc "Use pi-ui in your browser"
   homepage "https://github.com/hyperpuncher/pi-ui"
-  version "0.84.1"
+  version "0.84.2"
   depends_on :macos
 
   on_macos do
     on_arm do
       url "https://github.com/hyperpuncher/pi-ui/releases/download/v#{version}/pi-ui-darwin-arm64.tar.zst"
-      sha256 "d429c58a424928148a7bd1d651de8c4dc6fd20fc71f3fc0d36b5f0960702addd"
+      sha256 "57041ef91fa87862da1b30d4710c08cf7c2ce5c71f94a30831f88053192b421d"
     end
     on_intel do
       url "https://github.com/hyperpuncher/pi-ui/releases/download/v#{version}/pi-ui-darwin-x64.tar.zst"
-      sha256 "17a846e920d0e392c699ad9d9d75abf9c99d7b1b85ca81a966d1d76dcbd8bf98"
+      sha256 "a1120f894a1a4e52982944283b8e6e089185b2d0b84c80a9b31c8d06b2f1926e"
     end
   end
 
