@@ -1,13 +1,13 @@
 class Yoink < Formula
   desc "url > md"
   homepage "https://github.com/hyperpuncher/yoink"
-  version "0.4.3"
+  version "0.4.4"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/hyperpuncher/yoink/releases/download/v#{version}/yoink-macos-arm64.tar.zst"
-      sha256 "15c955d1c0bef2ae5beae3ecf76fd119468e42cce678a1d806f2faff3c044020"
+      sha256 "0ef92d51fb7ff9135ddf04ebc11a448bbfd1046f8ce1476439e87d12f6504b69"
     end
   end
 
@@ -15,11 +15,11 @@ class Yoink < Formula
     depends_on "curl"
     on_arm do
       url "https://github.com/hyperpuncher/yoink/releases/download/v#{version}/yoink-linux-arm64.tar.zst"
-      sha256 "7eb8060bfb179e6d5a2181e5eec4a232a23a74eb556df6a1053610f42dd3ba9b"
+      sha256 "ed04bce4612d362977534d4c8e943abd9fe3aa25e73cbf9a0dce24ecdd67fa36"
     end
     on_intel do
       url "https://github.com/hyperpuncher/yoink/releases/download/v#{version}/yoink-linux-x64.tar.zst"
-      sha256 "e0d1989e2d70909a954e89ad359260bd3af5b280d4249c566e0c82c69d8408d5"
+      sha256 "d183de76d96282d39433c3702f1ea1f0a7d98ad128121fffbbf100ae492ba63c"
     end
   end
 
